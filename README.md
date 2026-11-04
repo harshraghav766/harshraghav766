@@ -1,16 +1,30 @@
-## Hi there 👋
+[README.md](https://github.com/user-attachments/files/34380393/README.md)
+<!-- Hi! This is Harshit Kumar's GitHub profile README. -->
+<div align="center">
 
-<!--
-**harshraghav766/harshraghav766** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Intro](./assets/hero.png?v=2)
 
-Here are some ideas to get you started:
+![About](./assets/about-life.png?v=2)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Stack](./assets/stack.png?v=2)
+
+![ID](./assets/id-dashboard.png?v=2)
+
+![Connect](./assets/connect.png?v=2)
+
+</div>
+
+## Featured project
+
+### [RAG AI Assistant](https://github.com/harshraghav766/my-rag-ai-assistance)
+A Retrieval-Augmented Generation (RAG) assistant that works with uploaded course or reference documents. It builds a searchable knowledge base and retrieves relevant passages to help generate context-grounded answers. The project explores document ingestion, vector search, and locally run language models.
+
+## Connect with me
+
+- [GitHub](https://github.com/harshraghav766)
+- [LinkedIn](https://www.linkedin.com/in/harsh-raghav-117810343)
+- [Instagram](https://www.instagram.com/harshu_7__._)
+
+---
+
+<sub>PNG files are used for reliable rendering in GitHub README. Editable SVG source files and original portrait PNGs are also included in assets/.</sub>
