@@ -1,74 +1,42 @@
-[README.md](https://github.com/user-attachments/files/34380776/README.md)
-<div align="center">
+# Harshit Kumar | Aspiring Data Analyst
 
-![Intro](./assets/hero.png?v=2)
+I am a BCA student building practical skills in **SQL, Python, Excel and Power BI**. I enjoy cleaning data, exploring patterns, answering business questions and presenting findings clearly.
 
-![About](./assets/about-life.png?v=2)
+- **Target role:** Data Analyst (Fresher)
+- **Education:** BCA, Mangalayatan University (2024–2027)
+- **Location:** Bulandshahr, Uttar Pradesh, India
+- **Current focus:** SQL analysis, Python EDA, Excel reporting and Power BI dashboards
 
-![Stack](./assets/stack.png?v=2)
+## Technical skills
 
-![ID](./assets/id-dashboard.png?v=2)
+| Area | Tools / concepts |
+|---|---|
+| Querying | SQL, joins, CTEs, subqueries, aggregations, window functions |
+| Programming & analysis | Python, Pandas, NumPy |
+| Spreadsheets & BI | Excel, Power BI, Power Query |
+| Visualization | Matplotlib |
+| Applied AI (additional) | Streamlit, FAISS, Ollama, RAG |
 
-![Connect](./assets/connect.png?v=2)
+## Selected projects
 
-</div>
+### [Data Analyst AI Agent](https://github.com/harshraghav766/data-analyst-ai-agent)
+An n8n workflow connecting a spreadsheet-based data source with an AI agent and an email workflow. The repository includes the workflow export and setup notes.
 
----
+### [RAG AI Teaching Assistant](https://github.com/harshraghav766/my-rag-ai-assistance)
+A local document-question-answering application built with Streamlit, Ollama and FAISS/LlamaIndex. An applied-AI project alongside my analytics work.
 
-## Featured project
+### [Portfolio](https://github.com/harshraghav766/my-portfolio)
+A responsive portfolio website with my background, skills and selected work.
 
-<table>
-<tr>
-<td width="100%">
-<h3><a href="https://github.com/harshraghav766/my-rag-ai-assistance">RAG AI Assistant</a></h3>
+## What I am working towards
 
-A Retrieval-Augmented Generation (RAG) assistant that works with uploaded course or reference documents. It builds a searchable knowledge base and retrieves relevant passages to help generate context-grounded answers.
+- Building end-to-end analytics projects with clear business questions.
+- Publishing reproducible SQL and Python analysis with documented findings.
+- Creating Power BI dashboards with meaningful KPIs and DAX measures.
 
-**Focus areas:** Document ingestion · Retrieval · Vector search · Local language models
+## Connect
 
-**Repository:** [View source code](https://github.com/harshraghav766/my-rag-ai-assistance)
-</td>
-</tr>
-</table>
+- [LinkedIn](https://www.linkedin.com/in/harsh-raghav-117810343/)
+- [GitHub](https://github.com/harshraghav766)
 
-## What I'm focused on
-
-| Data Analytics | Data Science | Applied AI |
-|:---:|:---:|:---:|
-| Exploring and cleaning data | Learning predictive modelling | Building document-based AI tools |
-| SQL, Excel, Power BI | Python, Pandas, NumPy | RAG, FAISS, Ollama |
-
-## Technical toolkit
-
-**Languages & data:** Python · SQL · Pandas · NumPy
-
-**Analytics & visualization:** Excel · Power BI · Matplotlib
-
-**Machine learning & AI:** Scikit-learn · Streamlit · FAISS · Ollama · AI tools
-
-## A little more about me
-
-- 🎮 I enjoy video games.
-- ✈️ I love travelling.
-- 📍 Based in Bulandshahr, India.
-- 💡 Interested in turning raw data into useful business insights.
-
-## Let's connect
-
-I'm interested in connecting with people working in data analytics, data science, and applied AI.
-
-<p>
-<a href="https://www.linkedin.com/in/harsh-raghav-117810343">LinkedIn</a> ·
-<a href="https://www.instagram.com/harshu_7__._">Instagram</a> ·
-<a href="https://github.com/harshraghav766">GitHub</a>
-</p>
-
----
-
-<div align="center">
-
-**Thanks for visiting my profile!**
-
-*Learning, building, and improving one project at a time.*
-
-</div>
+I value clear analysis, reproducible work and honest documentation.
